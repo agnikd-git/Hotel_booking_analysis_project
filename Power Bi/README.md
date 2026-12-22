@@ -1,7 +1,8 @@
 # Power BI Dashboards
 
 ## 1. Summary Dashboard
-![Summary Dashboard](./Screenshots/Summary%20Dashboard.png)
+![Booking Analysis Dashboard](./Screenshots/Booking_analysis%20dashboard.png)
+
 
 ## 2. Booking Performance Dashboard
 ![Booking Dashboard](./Screenshots/Booking_analysis%20dashboard.png)
