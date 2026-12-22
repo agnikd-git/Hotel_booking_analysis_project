@@ -29,7 +29,7 @@ Ultimately, the goal is to leverage historical data to improve operational plann
 
 # Project Workflow
 
-**1. Data Cleaning** — Python Pandas - [ /pandas ](./Pandas/) 
+**1. Data Cleaning** — Python Pandas ([Pandas](./Pandas/))
 
 Prepared the raw dataset for analysis by carrying out data-cleaning and preparation tasks.
 
@@ -39,11 +39,11 @@ Prepared the raw dataset for analysis by carrying out data-cleaning and preparat
 - Identified and resolved Duplication issues.
 - Organised the data for the analysis workflow.
 
-**2. Data Analysis** — SQL - [ /sql ](./sql/) 
+**2. Data Analysis** — SQL ([SQL](./sql/))
 
 The SQL scripts used for the analysis are available in the repository.
 
-**3. Data Visualisation** — Power BI - [ /powerbi ](./Power%20Bi/) 
+**3. Data Visualisation** — Power BI ([Power BI](./Power%20Bi/))
 
 Created DAX measures and developed Power BI dashboards to present the results in a clear, business-focused format.
 
