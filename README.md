@@ -6,7 +6,7 @@ Inspired by my experience working with a tourism and hospitality company, I deve
 
 This project analyses hotel booking data covering 2023–2026 to identify trends, evaluate business performance, and uncover opportunities for improvement. Python Pandas was used for data cleaning, SQL for data analysis, and Power BI for data modelling, DAX calculations, and interactive dashboards. The analysis aims to provide actionable insights that help hotel management optimise operations, improve customer experience, and make better strategic decisions.
 
-![Summary Dashboard](screenshots/Booking_analysis dashboard.png)
+![Summary Dashboard](screenshots/Booking_analysisdashboard.png)
 
 # Tools & Technologies
 
