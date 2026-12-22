@@ -8,6 +8,7 @@ This project analyses hotel booking data covering 2023–2026 to identify trends
 
 ![Booking Analysis Dashboard](./Screenshots/Booking_analysis%20dashboard.png)
 
+
 # Tools & Technologies
 
 - Python Pandas - Data cleaning and preparation
