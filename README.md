@@ -43,7 +43,7 @@ Prepared the raw dataset for analysis by carrying out data-cleaning and preparat
 
 The SQL scripts used for the analysis are available in the repository.
 
-**3. Data Visualisation** — Power BI ([Power BI](./Power%20Bi/))
+**3. Data Visualisation** — Power BI ([Power BI](./Power%20Bi/)) 
 
 Created DAX measures and developed Power BI dashboards to present the results in a clear, business-focused format.
 
