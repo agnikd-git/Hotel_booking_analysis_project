@@ -29,8 +29,7 @@ Ultimately, the goal is to leverage historical data to improve operational plann
 
 # Project Workflow
 
-**1. Data Cleaning** — Python Pandas
-[Python (Pandas) – Data Cleaning](./Pandas/)
+**1. Data Cleaning** — Python Pandas [ PANDAS folder ](./Pandas/) 
 
 Prepared the raw dataset for analysis by carrying out data-cleaning and preparation tasks.
 
